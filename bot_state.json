@@ -1,0 +1,119 @@
+{
+  "last_update_id": 551281940,
+  "admin_chat_id": null,
+  "drafts": {
+    "3bb9008c": {
+      "id": "3bb9008c",
+      "kind": "news",
+      "title": "Bitcoin bears pile in as funding rates hit extreme lows",
+      "text": "Битковчики начинают угнетяться из-за высоких курсов расхода.\nТестированные данные показывают, что лимит финансирования снижает активитацию рынка.",
+      "context": {
+        "title": "Bitcoin bears pile in as funding rates hit extreme lows",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wNzBjNjFWV2twOTF0ajVtLXdZUlUzdkdkMExDRGwta2ZEYVRCVF9HeDQzMHBKTlFxRFpRLUxLS1l5bXpIR003YkZCS0xTaWlDb0k4cjQwelY?oc=5",
+        "summary": "Bitcoin bears pile in as funding rates hit extreme lows Cryptonews.net",
+        "source": "Cryptonews.net",
+        "published_at": "2026-04-27T09:51:36+00:00",
+        "query": "bitcoin OR btc futures OR perpetual OR derivatives OR liquidation OR open interest OR funding rate",
+        "score": 54.19712904805556,
+        "trigger": "manual"
+      },
+      "source_name": "Cryptonews.net",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wNzBjNjFWV2twOTF0ajVtLXdZUlUzdkdkMExDRGwta2ZEYVRCVF9HeDQzMHBKTlFxRFpRLUxLS1l5bXpIR003YkZCS0xTaWlDb0k4cjQwelY?oc=5",
+      "photo_file_id": "AgACAgIAAxkBAAMcae9LKREWd35S2fsvBta0KuAyDVcAApgVaxsJrXlLyXk4DoxARooBAAMCAAN5AAM7BA",
+      "status": "sent",
+      "revision": 1,
+      "created_at": "2026-04-27T11:39:48.217836+00:00",
+      "admin_message_id": 26,
+      "admin_chat_id": 1471748371,
+      "channel_message_id": 15
+    },
+    "b3eb00c1": {
+      "id": "b3eb00c1",
+      "kind": "news",
+      "title": "US Stock Futures Slip, Oil Rises as US-Iran Talks Stall; Crypto Edges Higher",
+      "text": "Торги в США ползуются: фьючерсы на индексы падают, а нефть подскочила после того, как переговоры с Ираном застряли. Это сразу отразилось на крипте — BTC≈26 800 $, ETH≈1 680 $, оба пробили небольшие уровни сопротивления.\n\nДля нас важны два момента: падение фондовых фьюч дает шанс на рост спроса на «безопасный» актив‑крипту, а рост нефти сигнализирует о повышенной инфляционной нагрузке, что традиционно поднимает открытый интерес по BTC‑фьючерсам и делает funding‑ставки более выгодными для длинных позиций. Следите за…",
+      "context": {
+        "title": "US Stock Futures Slip, Oil Rises as US-Iran Talks Stall; Crypto Edges Higher",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBreHNCSm9NTFJVczk4UzNqMG4ybXA3M1RpNVprdktzSm1xTU5kQnhSMHRQNDVfYWZnUDJjbkRuWkFPNVZqcEhkd1FjSG93dmZQdDBUbA?oc=5",
+        "summary": "US Stock Futures Slip, Oil Rises as US-Iran Talks Stall; Crypto Edges Higher bloomingbit",
+        "source": "bloomingbit",
+        "published_at": "2026-04-26T23:40:50+00:00",
+        "query": "oil OR dollar OR treasury yields OR tariff OR Iran risk assets bitcoin crypto",
+        "score": 41.0,
+        "trigger": "manual"
+      },
+      "source_name": "bloomingbit",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBreHNCSm9NTFJVczk4UzNqMG4ybXA3M1RpNVprdktzSm1xTU5kQnhSMHRQNDVfYWZnUDJjbkRuWkFPNVZqcEhkd1FjSG93dmZQdDBUbA?oc=5",
+      "photo_file_id": null,
+      "status": "skipped",
+      "revision": 1,
+      "created_at": "2026-04-27T11:40:55.440049+00:00",
+      "admin_message_id": 35,
+      "admin_chat_id": 1471748371,
+      "channel_message_id": null
+    },
+    "0aefa577": {
+      "id": "0aefa577",
+      "kind": "morning",
+      "title": "Утренний пост",
+      "text": "Привет, ребята. Уже кое-какие графики встали в окно: Bitcoin‑узлы сгущаются, так как ставки финансирования падают до рекордно низких значений – кажется, бык теперь пытается вернуть свой гримас. А на рынке акций меняет свой ритм: индексы слегка упали, но цены на нефть растут из‑за разочарования в переговорах с Ираном. В крипте небольшая всплеск, но она всё равно держит свою предсказуемую точку — пароит к пользованию…",
+      "context": {
+        "headlines": [
+          {
+            "title": "Bitcoin bears pile in as funding rates hit extreme lows",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wNzBjNjFWV2twOTF0ajVtLXdZUlUzdkdkMExDRGwta2ZEYVRCVF9HeDQzMHBKTlFxRFpRLUxLS1l5bXpIR003YkZCS0xTaWlDb0k4cjQwelY?oc=5",
+            "summary": "Bitcoin bears pile in as funding rates hit extreme lows Cryptonews.net",
+            "source": "Cryptonews.net",
+            "published_at": "2026-04-27T09:51:36+00:00",
+            "query": "bitcoin OR btc futures OR perpetual OR derivatives OR liquidation OR open interest OR funding rate",
+            "score": 54.146729551944446
+          },
+          {
+            "title": "US Stock Futures Slip, Oil Rises as US-Iran Talks Stall; Crypto Edges Higher",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBreHNCSm9NTFJVczk4UzNqMG4ybXA3M1RpNVprdktzSm1xTU5kQnhSMHRQNDVfYWZnUDJjbkRuWkFPNVZqcEhkd1FjSG93dmZQdDBUbA?oc=5",
+            "summary": "US Stock Futures Slip, Oil Rises as US-Iran Talks Stall; Crypto Edges Higher bloomingbit",
+            "source": "bloomingbit",
+            "published_at": "2026-04-26T23:40:50+00:00",
+            "query": "oil OR dollar OR treasury yields OR tariff OR Iran risk assets bitcoin crypto",
+            "score": 41.0
+          },
+          {
+            "title": "CryptoQuant CEO Says Bitcoin Rally Is Futures-Driven as On-Chain Demand Keeps Falling",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03cS1XRUt6MDJpMVZ1Vm5WelJTR2hWb2s4XzRtZ09pUFdScnJwRWRmTnRuQ1Q4akh1UjNNTk8zbHI3U2VwWTZ5a2RwdVBHNlRHNHI1VA?oc=5",
+            "summary": "CryptoQuant CEO Says Bitcoin Rally Is Futures-Driven as On-Chain Demand Keeps Falling bloomingbit",
+            "source": "bloomingbit",
+            "published_at": "2026-04-27T07:07:46+00:00",
+            "query": "bitcoin ETF OR ethereum ETF OR crypto inflows OR institutional demand bitcoin",
+            "score": 39.416184735
+          }
+        ],
+        "trigger": "manual"
+      },
+      "source_name": "",
+      "source_url": "",
+      "photo_file_id": null,
+      "status": "pending",
+      "revision": 1,
+      "created_at": "2026-04-27T11:43:10.568205+00:00",
+      "admin_message_id": 38,
+      "admin_chat_id": 1471748371,
+      "channel_message_id": null
+    }
+  },
+  "recent_news_links": [
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wNzBjNjFWV2twOTF0ajVtLXdZUlUzdkdkMExDRGwta2ZEYVRCVF9HeDQzMHBKTlFxRFpRLUxLS1l5bXpIR003YkZCS0xTaWlDb0k4cjQwelY?oc=5"
+  ],
+  "awaiting_photo_for": null,
+  "awaiting_example_kind": null,
+  "schedule": {
+    "date": "2026-04-27",
+    "next_morning_at": null,
+    "next_news_slots": [
+      "2026-04-27T17:13:34+03:00"
+    ],
+    "next_pulse_at": null
+  },
+  "settings": {
+    "pulse_enabled": false
+  }
+}
